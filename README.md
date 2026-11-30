@@ -1,6 +1,6 @@
 # IndustryOR GurobiPy benchmark
 
-## Sources and versions
+## Sources
 
 - **Original IndustryOR (ORLM, 2024).** ORLM introduced 100 benchmark problems from eight industries. [ORLM paper](https://arxiv.org/html/2405.17743)
 - **CardinalOperations revision.** The maintainers updated the original 100-problem dataset on Hugging Face. [Revised dataset](https://huggingface.co/datasets/CardinalOperations/IndustryOR) · [Dataset revision](https://huggingface.co/datasets/CardinalOperations/IndustryOR/commit/b00811923f167cdf4ae1677c33cd61d4eea78f48)
