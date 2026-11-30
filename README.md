@@ -23,12 +23,12 @@ We changed the `question` and `answer` fields in **rows 001 and 002**. The given
 | 002 | The revised statement counts new machines assigned to operations upon delivery. The model maximizes that count subject to annual operator availability and fleet balances. | 1,350 | 225 | 225 |
 | 030 | The statement and answer come from OptiMind. The model uses the stated hourly processing rates. | 1,190.38 yuan | 1,190.38 yuan | 1,190.41 yuan |
 
-### Earlier IndustryOR releases
+### Published versions and objective checks
 
-- **001.** The original and revised CardinalOperations statements both leave inventory carryover unspecified. The original lists 219,816 yuan. The revised 219,888 yuan matches the model with zero carryover.
-- **002.** The original leaves the horizon and objective unclear. The revision asks for a two-year training count and leaves the training allocation unspecified. Both list 125. OptiMind's ten-year rewrite introduces the conflict between immediate assignments and cumulative fleet-years.
+- **001.** Original IndustryOR, SIRL, the CardinalOperations revision, and OptiMind use the same wording apart from formatting. The revised **219,888 yuan** matches a solve with zero carryover, an additional constraint. The corrected CSV makes free carryover and the week-8 ending conditions explicit.
+- **002.** SIRL and the CardinalOperations revision share a two-year question with reference **125**. For OptiMind's ten-year question, the written formula gives **225** and the fleet-years wording gives **1,325** under the same timing and capacity rules. Both differ from OptiMind's **1,350**.
 
-[Original and OptiMind comparison](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/comparisons/industryOR_original_vs_ours.html) · [CardinalOperations revision](https://huggingface.co/datasets/CardinalOperations/IndustryOR/blob/main/IndustryOR.json)
+[Published statements and GurobiPy checks](data/comparisons/industryor_optimind_vs_corrected.md)
 
 ## How statements match models
 
