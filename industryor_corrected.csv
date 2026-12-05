@@ -1,27 +1,13 @@
 problem_class,question,answer,model_file
-"['Production Planning Problem', 'Capacitated Lot-sizing Problem (CLSP)']","A factory produces foods I and II over eight weeks. It starts with 50 skilled workers who remain employed throughout the eight weeks. The factory must train exactly 50 additional workers by the end of week 8.
+"['Production Planning Problem', 'Capacitated Lot-sizing Problem (CLSP)']","A factory produces two types of food, I and II, and currently has 50 skilled workers. It is known that one skilled worker can produce $10 \ \mathrm{kg} / \ \mathrm{h}$ of food I or $6 \ \mathrm{kg} / \ \mathrm{h}$ of food II. According to contract bookings, the weekly demand for these two foods will rise sharply, as shown in Table 1-11. Therefore, the factory has decided to train 50 new workers by the end of the 8th week. It is known that a worker works $40 \ \mathrm{h}$ per week, and a skilled worker can train up to three new workers in two weeks (during the training period, both the skilled worker and the trainees do not participate in production). The weekly wage of a skilled worker is 360 yuan, the weekly wage of a trainee during the training period is 120 yuan, and after training, the wage is 240 yuan per week, with the same production efficiency as skilled workers. During the transition period of training, many skilled workers are willing to work overtime, and the factory has decided to arrange some workers to work $60 \ \mathrm{h}$ per week, with a weekly wage of 540 yuan. If the booked food cannot be delivered on time, the compensation fee for each week of delay per $ \ \mathrm{kg}$ is 0.5 yuan for food I and 0.6 yuan for food II. The factory is not allowed to produce food early and carry it into later weeks. Under these conditions, how should the factory make comprehensive arrangements to minimize the total cost?
 
-A training cohort can start in any of weeks 1 through 7 and lasts two consecutive weeks. An original skilled worker can train up to three new workers at a time and stays with the same cohort for both weeks. Trainers and trainees do no production during those weeks. Trainees earn 120 yuan in each training week. Starting the week after training ends, graduates earn 240 yuan per week and have up to 40 production hours each week.
+Table 1-11
 
-Each original skilled worker earns 360 yuan per week, including weeks spent training others. In a week when an original skilled worker is available for production, the factory can schedule that worker for up to 40 hours at the regular wage or up to 60 hours at a wage of 540 yuan. Any worker available for production can divide those hours between making food I at 10 kg per hour and food II at 6 kg per hour. Worker counts are integers and food quantities can be fractional.
-
-The table gives weekly demand in kg.
-
-| Food | Week 1 | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 | Week 8 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| I | 10000 | 10000 | 12000 | 12000 | 16000 | 16000 | 20000 | 20000 |
-| II | 6000 | 7200 | 8400 | 10800 | 10800 | 12000 | 12000 | 12000 |
-
-Demand is due by the end of its listed week. The factory can carry any amount of finished inventory into later weeks at no cost. Each kg of unfilled demand at the end of a week incurs a penalty of 0.5 yuan for food I or 0.6 yuan for food II, and remains due in the next week. There is no initial inventory or backlog. By the end of week 8, all demand must be fulfilled and no inventory may remain.
-
-Choose the training schedule, overtime assignments, production, and deliveries to minimize total wages and delay penalties over the eight weeks. What is the minimum total cost in yuan?",219600.0,problem_001.py
-"['Capacitated Lot-sizing Problem (CLSP)', 'Lot-Sizing Problem', 'Production Planning Problem', 'Discrete Lot-sizing and Scheduling Problem', 'Operations Optimization']","A company manages a fleet of industrial equipment over ten years. At the start of each year $t=1,\ldots,10$, two production lines deliver 10 and 15 new machines, for a total of 25. Assign each new machine immediately to operations or training. Let $x_t$ denote the number of the year's new machines assigned immediately to operations and $y_t=25-x_t$ the number assigned to training.
-
-At the start of each year, a machine still in training from an earlier year may transfer to operations. A machine stays in its assigned role throughout the year, and machines in operations remain there through year 10. Every machine in operations requires one distinct qualified operator for that year. Every machine assigned to training for that year qualifies five new operators who enter the qualified operator pool at the start of the next year. Training machines require no operators from that pool.
-
-The fleet and qualified operator pool are empty before the first delivery. Machines stay in the fleet after delivery, and operators stay in the pool after qualification. All allocation and transfer decisions are integer counts.
-
-Choose the allocations and transfers to maximize $\sum_{t=1}^{10} x_t$. Only machines assigned to operations immediately upon delivery count toward the objective. What is the maximum number of such assignments?",225.0,problem_002.py
+| Week | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|------|---|---|---|---|---|---|---|---|
+| I    | 10000 | 10000  | 12000  | 12000  | 16000  | 16000  | 20000  | 20000  |
+| II   | 6000 | 7200 | 8400 | 10800 | 10800 | 12000  | 12000  | 12000  |",219888.0,problem_001.py
+"['Capacitated Lot-sizing Problem (CLSP)', 'Lot-Sizing Problem', 'Production Planning Problem', 'Discrete Lot-sizing and Scheduling Problem', 'Operations Optimization']","Each year $t=1,\dots ,n$ two production lines deliver $a_1=10$ and $a_2=15$ new machines (25 total). $n=10$. Decide how many of that year's 25 machines, $x_t$, enter operation immediately and how many, $y_t=25-x_t$, become training platforms. Each machine in training qualifies five new operators each year, available at the start of the next year. Every machine in operation requires one qualified operator, and training machines can be reassigned to operations in later years. Starting with no machines or operators, choose integer allocations and transfers subject to annual operator-availability and fleet-balance constraints. Maximize $\sum_{t=1}^{10} x_t$, the total number of new machines put into operation upon delivery.",225.0,problem_002.py
 "['Capacitated Lot-sizing Problem (CLSP)', 'Production Planning Problem']","A company specializing in foldable tables needs to create an optimal production and human resources plan for a six-month period (January to June) to maximize its total net profit. The plan must detail monthly in-house production levels, outsourcing quantities, and workforce management (hiring/firing).
 
 **Initial Conditions (at the start of January):**
@@ -370,7 +356,7 @@ Data Table
 | B2 | 4 | - | 11 | 7000 | 783 | 0.11 |
 | B3 | 7 | - | - | 4000 | 200 | 0.05 |
 | Raw Material Cost (Yuan/piece) | 0.25 | 0.35 | 0.5 | - | - | - |
-| Unit Price (Yuan/piece) | 1.25 | 2 | 2.8 | - | - | - |",1190.38,problem_030.py
+| Unit Price (Yuan/piece) | 1.25 | 2 | 2.8 | - | - | - |",1190.41,problem_030.py
 ['Production Planning Problem'],"A product consists of three components produced by four workshops, each with a limited number of production hours. Table 1.4 below provides the production rates of the three components. The objective is to determine the number of hours each workshop should allocate to each component to maximize the number of completed products. Formulate this problem.
 
 Table 1.4
