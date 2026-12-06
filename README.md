@@ -31,8 +31,6 @@ Therefore, we revise the optimal value to
 
 This matches the revised version of the IndustryOR benchmark [[2]](#ref-2), although they did not add this constraint.
 
-<br>
-
 ### Problem 002
 
 The original statement in OptiMind [[4]](#ref-4) says to
@@ -50,8 +48,6 @@ and replace $x_t$ with $A_t$ in the objective sum.
 Therefore, we revise the optimal value to
 
 > **1,325**
-
-<br>
 
 ### Problem 030
 
@@ -75,7 +71,7 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-1"></a>
 
-[1] C. Huang, Z. Tang, S. Hu, R. Jiang, X. Zheng, D. Ge, B. Wang, and Z. Wang, *ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling*, Oper. Res. **73** (2025), no. 6, 2986–3009. [DOI](https://doi.org/10.1287/opre.2024.1233) · [Original 2024 preprint](https://arxiv.org/abs/2405.17743v1).
+[1] C. Huang, Z. Tang, S. Hu, R. Jiang, X. Zheng, D. Ge, B. Wang, and Z. Wang, *ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling*, Operations Research **73** (2025), no. 6, 2986–3009. [DOI](https://doi.org/10.1287/opre.2024.1233) · [Original 2024 preprint](https://arxiv.org/abs/2405.17743v1).
 
 <a name="ref-2"></a>
 
@@ -83,8 +79,8 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-3"></a>
 
-[3] Y. Chen, J. Xia, S. Shao, D. Ge, and Y. Ye, *Solver-Informed RL: Grounding Large Language Models for Authentic Optimization Modeling*, Adv. Neural Inf. Process. Syst. **38** (2025), 117446–117488. [DOI](https://doi.org/10.52202/085713-3539) · [Benchmark release notes](https://github.com/Cardinal-Operations/SIRL#updates).
+[3] Y. Chen, J. Xia, S. Shao, D. Ge, and Y. Ye, *Solver-Informed RL: Grounding Large Language Models for Authentic Optimization Modeling*, Proceedings of the Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025), vol. **38**, 117446–117488. [DOI](https://doi.org/10.52202/085713-3539) · [Benchmark release notes](https://github.com/Cardinal-Operations/SIRL#updates).
 
 <a name="ref-4"></a>
 
-[4] Z. Chen, X. Zhang, H. Zope, H. Barbalho, K. Mellou, M. Molinaro, J. Kulkarni, I. Menache, and S. Li, *OptiMind: Teaching LLMs to Think Like Optimization Experts*, arXiv preprint (2025). [arXiv:2509.22979v1](https://arxiv.org/abs/2509.22979v1) · [Cleaned IndustryOR CSV](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/optimind_cleaned_classified_industryor.csv).
+[4] X. Zhang, Z. Chen, H. Zope, H. Barbalho, K. Mellou, M. Molinaro, J. Kulkarni, I. Menache, and S. Li, *OptiMind: Improving Small Language Models for Optimization Modeling through Formulation Guidance and Multi-Turn Learning*, accepted to the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026). [Microsoft Research](https://www.microsoft.com/en-us/research/publication/optimind-improving-small-language-models-for-optimization-modeling-through-formulation-guidance-and-multi-turn-learning/) · [arXiv:2509.22979v1](https://arxiv.org/abs/2509.22979v1) · [Cleaned IndustryOR CSV](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/optimind_cleaned_classified_industryor.csv).
