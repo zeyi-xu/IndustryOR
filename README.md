@@ -75,7 +75,7 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-2"></a>
 
-[2] Cardinal Operations, *IndustryOR*, Hugging Face dataset (May 3, 2026), revision `b008119`. [Dataset revision](https://huggingface.co/datasets/CardinalOperations/IndustryOR/commit/b00811923f167cdf4ae1677c33cd61d4eea78f48).
+[2] *IndustryOR*, an updated version seemingly associated with [[1]](#ref-1) (May 3, 2026). [Dataset revision](https://huggingface.co/datasets/CardinalOperations/IndustryOR/commit/b00811923f167cdf4ae1677c33cd61d4eea78f48).
 
 <a name="ref-3"></a>
 
