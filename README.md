@@ -4,7 +4,10 @@
 
 We revisit IndustryOR, an “industrial benchmark for evaluating LLMs in solving practical OR problems” first introduced in [[1]](#ref-1) and later revised in [[2]](#ref-2)[[3]](#ref-3)[[4]](#ref-4). The version we studied is the latest OptiMind revision [[4]](#ref-4), with 99 problems across 30 problem classes, covering linear, integer, and mixed-integer programming.
 
-In this repository, we generate Python code matching the intended models (see [Code Generation](#code-generation)) and further revise some problem descriptions to resolve ambiguities (see [Data Discrepancies](#data-discrepancies)). The generated code is in [`code/`](code/), and the refined dataset is in [`industryor_corrected.csv`](industryor_corrected.csv), with the `model_file` column in the CSV matching each problem to its Python script by filename.
+In particular, we generate Python code matching the intended models, and further revise some discrepancies in problem descriptions / formula display / optimal values :
+
+1. We find it would be helpful to have executable Python code for each problem in the benchmark, so we generate it using GPT-6.2 Astra (as explained in [Code Generation](#code-generation)) and store the code in [`code/`](code/), with the `model_file` column in [`industryor_corrected.csv`](industryor_corrected.csv) matching problems with their code.
+2. We revise the discrepancies in problems 001, 002, and 030 (as explained in [Data Discrepancies](#data-discrepancies)), with the revised IndustryOR benchmark in [`industryor_corrected.csv`](industryor_corrected.csv).
 
 ## Code Generation
 
