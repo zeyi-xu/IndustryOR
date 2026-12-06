@@ -65,6 +65,12 @@ which seems to be the second optimal value. We revise it to
 
 This also matches the May 2026 version of the IndustryOR benchmark [[2]](#ref-2).
 
+## Citation
+
+If you use the revised dataset or Python code, please cite this work.
+
+> Xinyuan Xie and Zeyi Xu, *IndustryOR Benchmark Revisit*, GitHub repository (2026). <https://github.com/zeyi-xu/IndustryOR>
+
 ## References
 
 <a name="ref-1"></a>
