@@ -36,13 +36,17 @@ The original statement in OptiMind [[4]](#ref-4) says to
 
 > … maximise the cumulative number of operational combat jet-years $\sum_{t=1}^{n} x_t$ …
 
-The wording counts every machine in operation each year, and the formula counts only new machines put into operation upon delivery. We revise the objective in one sentence.
+The formula counts only new jets that enter combat upon delivery, which seems to be different from the cumulative number of operation combat jets. So we introduce $A_t$
 
-> Maximize $\sum_{t=1}^{10} x_t$, the total number of new machines put into operation upon delivery.
+> Let $A_t$ be the total number of operational combat jets in year $t$, and assume that each pilot remains available for combat from the start of the year after training through year $n$.
+
+and replace $x_t$ with $A_t$ in the objective sum.
+
+> … maximise the cumulative number of operational combat jet-years $\sum_{t=1}^{n} A_t$ …
 
 Therefore, we revise the optimal value to
 
-> **225 machines**
+> **1,325**
 
 <br>
 

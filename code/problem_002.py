@@ -4,8 +4,8 @@ import gurobipy as gp
 from gurobipy import GRB
 
 
-def solve(count_active_stock: bool = False) -> float:
-    """Maximize immediate placements or, optionally, total active unit-years."""
+def solve(count_active_stock: bool = True) -> float:
+    """Maximize total active unit-years or, optionally, immediate placements."""
     with gp.Model("industryor_002") as model:
         model.Params.OutputFlag = 0
         model.Params.Threads = 1
@@ -45,8 +45,7 @@ def solve(count_active_stock: bool = False) -> float:
             previous_training = training[t]
             previous_operators = operators[t]
 
-        # The corrected question counts immediate placements from new deliveries.
-        # Active stock is available for auditing the earlier unit-years wording.
+        # The revised question counts the full operational fleet in each year.
         objective = active.sum() if count_active_stock else new_active.sum()
         model.setObjective(objective, GRB.MAXIMIZE)
 
