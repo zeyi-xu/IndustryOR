@@ -6,7 +6,7 @@ We revisit IndustryOR, an “industrial benchmark for evaluating LLMs in solving
 
 In particular, we generate Python code matching the intended models, and further revise some discrepancies in problem descriptions / formula display / optimal values :
 
-1. We find it would be helpful to have executable Python code for each problem in the benchmark, so we generate it using GPT-6.2 Astra (as explained in [Code Generation](#code-generation)) and store the code in [`code/`](code/), with the `model_file` column in [`industryor_corrected.csv`](industryor_corrected.csv) matching problems with their code.
+1. We find it would be helpful to have executable Python code for each problem in the benchmark. We generate it using GPT-6.2 Astra (as explained in [Code Generation](#code-generation)) and store the code in [`code/`](code/), with the `model_file` column in [`industryor_corrected.csv`](industryor_corrected.csv) matching problems with their code.
 2. We revise the discrepancies in problems 001, 002, and 030 (as explained in [Data Discrepancies](#data-discrepancies)), with the revised IndustryOR benchmark in [`industryor_corrected.csv`](industryor_corrected.csv).
 
 ## Code Generation
@@ -27,11 +27,11 @@ There are three reasons why we want to generate an executable Python code to eac
 
 The third point in [Code Generation](#code-generation) presents a challenge on how to verify the python codes are “correct” with respect to the OR problems. First, checking only the optimal value is not sufficient to verify that the code is consistent with the description of the problem, and having human experts verify this for each problem is expensive. Second, even with one correct code, the same OR problem may have many other correct versions of the code. We are unaware of a perfect solution to this issue, but we found it practical to leverage the ability of advanced closed-source LLMs to generate code and check whether it aligns with the problem description. Note that this approach has been adapted for both text generation [[5]](#ref-5) and math problem generation [[6]](#ref-6), and since operational research is a kind of combination of both and we use a more advanced teacher model, this approach can be regarded as a more up-to-date continuation of the previous works.
 
-### Future Directions
+### Further Directions
 
 It might also be valuable to investigate a procedure that reminds the user to check whether the problem description itself is really what they want, as discrepancies can be introduced there in the first place. This procedure may leverage more of the specialized knowledge of a certain business whose data is not quite available to the general language model yet (quite similar to the expert hints provided in OptiMind [[4]](#ref-4), though it might emphasize the business side more).
 
-#### Remark on future directions
+#### Remark on further directions
 
 It’s appealing to formalize certain properties for certain problem classes to avoid some naive discrepancies (current advanced LLMs can formalize mathematics or algorithms very efficiently for complex problems [[7]](#ref-7), so it’s possible to do so), but we are not sure about the necessity and efficiency of this approach in practice, and we did not pursue this direction in this project. However, this approach should be practical in producing better algorithms in solving problems with a clear mathematical description which may be released in a different paper.
 
