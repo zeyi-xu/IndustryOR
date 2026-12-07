@@ -29,7 +29,7 @@ The third point in [Code Generation](#code-generation) presents a challenge on h
 
 ### Further Directions
 
-It might also be valuable to investigate a procedure that reminds the user to check whether the problem description itself is really what they want before they finalize it, as discrepancies can be introduced there in the first place. This procedure may leverage more of the specialized knowledge of a certain business whose data is not quite available to the general language model yet (quite similar to the expert hints provided in OptiMind [[4]](#ref-4), though the procedure we talked about here might emphasize the business side more).
+It might be very valuable to investigate the discrepancies between the **real-world problem** and **its description** (even in natural language), as it occurs often that one may not know what one really wants, which may concentrate most of the discrepancies. It's therefore interesting to find an effective procedure that helps the user to make sure the questions they asked are questions they really care about. This procedure may leverage more of the specialized knowledge of a certain business whose data is not quite available to the general language model yet (quite similar to the expert hints provided in OptiMind [[4]](#ref-4), though the procedure we talked about here might emphasize the business side more).
 
 #### Remark on further directions
 
