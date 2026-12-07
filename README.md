@@ -33,7 +33,7 @@ It might also be valuable to investigate a procedure that reminds the user to ch
 
 #### Remark on further directions
 
-It’s appealing to formalize certain properties for certain problem classes to avoid some naive discrepancies (current advanced LLMs can formalize mathematics or algorithms very efficiently for complex problems [[7]](#ref-7), so it’s possible to do so), but we are not sure about the necessity and efficiency of this approach in practice, and we did not pursue this direction in this project. However, this approach should be practical in producing better algorithms in solving problems with a clear mathematical description which may be released in a different paper.
+It’s appealing to formalize certain properties for certain problem classes to avoid some naive discrepancies (current advanced LLMs can formalize mathematics or algorithms very efficiently for complex problems [[7]](#ref-7), so it’s possible to do so), but we are not sure about the necessity and efficiency of this approach in practice, and we did not pursue this direction in this project. However, this approach should be practical in producing better algorithms in solving problems with a clear mathematical description.
 
 ## Data Discrepancies
 
