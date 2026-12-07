@@ -99,15 +99,15 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-4"></a>
 
-[4] X. Zhang, Z. Chen, H. Zope, H. Barbalho, K. Mellou, M. Molinaro, J. Kulkarni, I. Menache, and S. Li, *OptiMind: Improving Small Language Models for Optimization Modeling through Formulation Guidance and Multi-Turn Learning*, accepted to NeurIPS 2026. [Microsoft Research](https://www.microsoft.com/en-us/research/publication/optimind-improving-small-language-models-for-optimization-modeling-through-formulation-guidance-and-multi-turn-learning/) · [arXiv:2509.22979v1](https://arxiv.org/abs/2509.22979v1) · [Cleaned IndustryOR CSV](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/optimind_cleaned_classified_industryor.csv).
+[4] X. Zhang, Z. Chen, H. Zope, H. Barbalho, K. Mellou, M. Molinaro, J. Kulkarni, I. Menache, and S. Li, *OptiMind: Improving Small Language Models for Optimization Modeling through Formulation Guidance and Multi-Turn Learning*, accepted to NeurIPS 2026. [arXiv:2509.22979v1](https://arxiv.org/abs/2509.22979v1) · [Cleaned IndustryOR CSV](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/optimind_cleaned_classified_industryor.csv).
 
 <a name="ref-5"></a>
 
-[5] Ronen Eldan and Yuanzhi Li, *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?* (2023). [Microsoft Research](https://www.microsoft.com/en-us/research/publication/tinystories-how-small-can-language-models-be-and-still-speak-coherent-english/) · [arXiv:2305.07759v2](https://arxiv.org/abs/2305.07759v2).
+[5] Ronen Eldan and Yuanzhi Li, *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?* (2023). [arXiv:2305.07759v2](https://arxiv.org/abs/2305.07759v2).
 
 <a name="ref-6"></a>
 
-[6] B. Liu, S. Bubeck, R. Eldan, J. Kulkarni, Y. Li, A. Nguyen, R. Ward, and Y. Zhang, *TinyGSM: achieving >80% on GSM8k with small language models* (2023). [Microsoft Research](https://www.microsoft.com/en-us/research/publication/tinygsm-achieving-80-on-gsm8k-with-small-language-models/) · [arXiv:2312.09241v1](https://arxiv.org/abs/2312.09241v1).
+[6] B. Liu, S. Bubeck, R. Eldan, J. Kulkarni, Y. Li, A. Nguyen, R. Ward, and Y. Zhang, *TinyGSM: achieving >80% on GSM8k with small language models* (2023). [arXiv:2312.09241v1](https://arxiv.org/abs/2312.09241v1).
 
 <a name="ref-7"></a>
 
