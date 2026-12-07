@@ -67,6 +67,12 @@ which seems to be the second optimal value. We revise it to
 
 This also matches the May 2026 version of the IndustryOR benchmark [[2]](#ref-2).
 
+## Challenge and Further Directions
+
+**Challenge.** The third point in [Code Generation](#code-generation) presents a challenge on how to verify the python codes are “correct” with respect to the OR problems. First, checking only the optimal value is not sufficient to verify that the code is consistent with the description of the problem, and having human experts verify this for each problem is expensive. Second, even with one correct solution, the same OR problem may have many other correct versions of the code. We are unaware of a perfect solution to this issue, but we found it practical to leverage the ability of advanced closed-source LLMs to generate code and check whether it aligns with the problem description. Note that this approach has been adapted for both text generation [[5]](#ref-5) and math problem generation [[6]](#ref-6), and since operational research is a kind of combination of both and we use a more advanced teacher model, this approach can be regarded as a more up-to-date continuation of the previous works. One may also try to formalize certain properties for certain problem classes to avoid some naive discrepancies (current advanced LLMs can formalize mathematics or algorithms very efficiently for complex problems [[7]](#ref-7), so it’s possible to do so), but we are not sure about the necessity and efficiency of this approach in practice, though probably it could work for producing better algorithms in solving problems with a clear mathematical description.
+
+**Future directions.** It might also be valuable to investigate a procedure that reminds the user to check whether the problem description itself is really what they want, as discrepancies can be introduced there in the first place. This procedure may leverage more of the specialized knowledge of a certain business whose data is not quite available to the general language model yet (quite similar to the expert hints provided in OptiMind [[4]](#ref-4), though it should emphasize the business side more).
+
 ## Citation
 
 If you use the revised dataset or Python code, please cite this work.
@@ -90,3 +96,15 @@ If you use the revised dataset or Python code, please cite this work.
 <a name="ref-4"></a>
 
 [4] X. Zhang, Z. Chen, H. Zope, H. Barbalho, K. Mellou, M. Molinaro, J. Kulkarni, I. Menache, and S. Li, *OptiMind: Improving Small Language Models for Optimization Modeling through Formulation Guidance and Multi-Turn Learning*, accepted to NeurIPS 2026. [Microsoft Research](https://www.microsoft.com/en-us/research/publication/optimind-improving-small-language-models-for-optimization-modeling-through-formulation-guidance-and-multi-turn-learning/) · [arXiv:2509.22979v1](https://arxiv.org/abs/2509.22979v1) · [Cleaned IndustryOR CSV](https://github.com/microsoft/OptiGuide/blob/main/optimind/data/optimind_cleaned_classified_industryor.csv).
+
+<a name="ref-5"></a>
+
+[5] R. Eldan and Y. Li, *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?*, arXiv:2305.07759 (2023). [Paper](https://arxiv.org/abs/2305.07759).
+
+<a name="ref-6"></a>
+
+[6] B. Liu, S. Bubeck, R. Eldan, J. Kulkarni, Y. Li, A. Nguyen, R. Ward, and Y. Zhang, *TinyGSM: achieving >80% on GSM8k with small language models*, arXiv:2312.09241 (2023). [Paper](https://arxiv.org/abs/2312.09241).
+
+<a name="ref-7"></a>
+
+[7] X. Xie, *Autoformalization Projects in Lean*. [GitHub collection](https://github.com/XinyuanXie-hub/XinyuanXie-hub.github.io/blob/main/lean-verification/index.html).
