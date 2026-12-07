@@ -99,12 +99,12 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-5"></a>
 
-[5] R. Eldan and Y. Li, *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?*, arXiv:2305.07759 (2023). [Paper](https://arxiv.org/abs/2305.07759).
+[5] R. Eldan and Y. Li, *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?*, arXiv preprint (2023). [arXiv:2305.07759v2](https://arxiv.org/abs/2305.07759v2).
 
 <a name="ref-6"></a>
 
-[6] B. Liu, S. Bubeck, R. Eldan, J. Kulkarni, Y. Li, A. Nguyen, R. Ward, and Y. Zhang, *TinyGSM: achieving >80% on GSM8k with small language models*, arXiv:2312.09241 (2023). [Paper](https://arxiv.org/abs/2312.09241).
+[6] B. Liu, S. Bubeck, R. Eldan, J. Kulkarni, Y. Li, A. Nguyen, R. Ward, and Y. Zhang, *TinyGSM: achieving >80% on GSM8k with small language models*, arXiv preprint (2023). [arXiv:2312.09241v1](https://arxiv.org/abs/2312.09241v1).
 
 <a name="ref-7"></a>
 
-[7] X. Xie, *Autoformalization Projects in Lean*. [GitHub collection](https://github.com/XinyuanXie-hub/XinyuanXie-hub.github.io/blob/main/lean-verification/index.html).
+[7] X. Xie, *Autoformalization Projects in Lean*. [Project webpage](https://xinyuanxie-hub.github.io/lean-verification/).
