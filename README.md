@@ -83,15 +83,15 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-1"></a>
 
-[1] C. Huang, Z. Tang, S. Hu, R. Jiang, X. Zheng, D. Ge, B. Wang, and Z. Wang, *ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling*, Operations Research **73** (2025), no. 6, 2986–3009. [DOI](https://doi.org/10.1287/opre.2024.1233) · [Original 2024 preprint](https://arxiv.org/abs/2405.17743v1).
+[1] C. Huang, Z. Tang, S. Hu, R. Jiang, X. Zheng, D. Ge, B. Wang, and Z. Wang, *ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling*, Operations Research **73** (2025), no. 6, 2986–3009. [DOI](https://doi.org/10.1287/opre.2024.1233) · [arXiv:2405.17743v1](https://arxiv.org/abs/2405.17743v1).
 
 <a name="ref-2"></a>
 
-[2] *IndustryOR*, an updated version seemingly associated with [[1]](#ref-1) (May 3, 2026). [Dataset revision](https://huggingface.co/datasets/CardinalOperations/IndustryOR/commit/b00811923f167cdf4ae1677c33cd61d4eea78f48).
+[2] *IndustryOR*, an updated version seemingly associated with [[1]](#ref-1) (May 3, 2026). [HuggingFace](https://huggingface.co/datasets/CardinalOperations/IndustryOR/commit/b00811923f167cdf4ae1677c33cd61d4eea78f48).
 
 <a name="ref-3"></a>
 
-[3] Y. Chen, J. Xia, S. Shao, D. Ge, and Y. Ye, *Solver-Informed RL: Grounding Large Language Models for Authentic Optimization Modeling*, NeurIPS 2025, vol. **38**, 117446–117488. [DOI](https://doi.org/10.52202/085713-3539) · [Benchmark release notes](https://github.com/Cardinal-Operations/SIRL#updates).
+[3] Y. Chen, J. Xia, S. Shao, D. Ge, and Y. Ye, *Solver-Informed RL: Grounding Large Language Models for Authentic Optimization Modeling*, NeurIPS 2025, vol. **38**, 117446–117488. [DOI](https://doi.org/10.52202/085713-3539) · [GitHub repository](https://github.com/Cardinal-Operations/SIRL#updates).
 
 <a name="ref-4"></a>
 
@@ -107,4 +107,4 @@ If you use the revised dataset or Python code, please cite this work.
 
 <a name="ref-7"></a>
 
-[7] X. Xie, *Autoformalization Projects in Lean*. [Project webpage](https://xinyuanxie-hub.github.io/lean-verification/).
+[7] X. Xie, *Autoformalization Projects in Lean*. [GitHub repository](https://xinyuanxie-hub.github.io/lean-verification/).
